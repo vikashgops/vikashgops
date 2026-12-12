@@ -14,7 +14,7 @@ A version-controlled reasoning database in Python and SQLite. Every fact carries
 ### SCM Assistant
 A supply-chain chatbot built on RAG with Flowise, Qdrant and Hugging Face embeddings, with chunking experiments documented.
 
-[github.com/vikashgops/Trinamix-Assignment-Project](https://github.com/vikashgops/Trinamix-Assignment-Project)
+[github.com/vikashgops/scm-assistant](https://github.com/vikashgops/scm-assistant)
 
 ### NEET Coach
 An adaptive NEET-UG prep app: daily mock tests, a weak-topic tracker, an NCERT-sourced doubt solver and a parent dashboard. Next.js, Prisma, Postgres, PWA. Private repo, built for a student I know.
