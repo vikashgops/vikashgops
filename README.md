@@ -1,6 +1,6 @@
 # Vikash Gopalak
 
-B.Tech in Information Technology, IIEST Shibpur (2026). I build AI applications in Python: RAG pipelines, LLM tooling and backend APIs. Based in Kolkata.
+B.Tech in Information Technology, IIEST Shibpur (2026). I build AI applications in Python: RAG pipelines, LLM tooling and backend APIs.
 
 **Open to:** AI/ML, agentic AI and Python backend roles.
 
